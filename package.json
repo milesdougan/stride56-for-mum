@@ -1,0 +1,22 @@
+{
+  "name": "stride50-runner-dashboard",
+  "version": "1.0.0",
+  "description": "Stride50 — Local mobile-accessible weekly workout, running, balance, strength & yoga dashboard for half-marathon and marathon training.",
+  "private": true,
+  "type": "module",
+  "main": "server/app.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "generate-media": "python3 scripts/generate_media.py",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:server": "node --test tests/unit/server-api.test.js",
+    "test:e2e": "python3 -m unittest discover -s tests/e2e -v"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  }
+}

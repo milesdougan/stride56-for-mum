@@ -1,0 +1,15 @@
+# Dependencies & runtime user state
+node_modules/
+data/
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+
+# Agent / workspace scratch artifacts
+.agents/
+.gemini/
+Downloads/
+.DS_Store
+*.log
